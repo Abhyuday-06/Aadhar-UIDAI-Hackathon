@@ -25,7 +25,7 @@ The solution is implemented as a modular Python (comments included for explanati
 
 ## Datasets
 **Note:** The dataset files are too large to be hosted directly on GitHub. Please download them from the following link and place them in the `data/` directory:
-**[LINK TO GOOGLE DRIVE DATASET FOLDER]**
+**[Download Data from Google Drive](https://drive.google.com/drive/folders/1QTx0li2bMNyDRumMCIOTLiLKJkfs-fUM?usp=sharing)**
 
 The analysis utilizes the following datasets:
 1.  **UIDAI Enrolment Data**: Daily enrolment counts by district and age group.
